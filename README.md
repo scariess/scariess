@@ -36,6 +36,7 @@ Learning how systems break so I can understand how to secure them 🔒︎ ༝
 
 ## 🐉 Dragons Slayed
 <img src="images/THM-Pre-Sec.jpg"/>
+<img src="CompTIA Security+ ce certificate.pdf"/>
 
 ## Experimenting with :
   <img src="https://img.shields.io/badge/Wireshark-pink?style=flat&logo=wireshark&logoColor=white"> <img src="https://img.shields.io/badge/Python-pink?style=flat&logo=Python&logoColor=white"> <img src="https://img.shields.io/badge/Kali Linux-pink?style=flat&logo=KaliLinux&logoColor=white" /> <img src="https://img.shields.io/badge/Burp%20Suite-pink?style=flat-square&logo=burpsuite&logoColor=white">
