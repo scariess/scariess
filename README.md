@@ -6,7 +6,7 @@ Learning how systems break so I can understand how to secure them 🔒︎ ༝
 - Jr Penetration Tester Path (in progress)
 [███████░░░] 70%
 - Havard CS50
-week 4/10
+week 5/10
 
 ## Currently learning:
 ♡ Ethical Hacking
